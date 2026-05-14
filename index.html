@@ -1,0 +1,137 @@
+var TOKEN = "8891275902:AAEutEQ9-qdJwd_7fbVk4QyAKpahwuyM99k";
+var CHANNEL_ID = "@jumpdssa"; 
+var MINI_APP_URL = "https://alxyarb.github.io/jumper-tma/index.html";
+var REG_URL = "https://enot.pp.ua/click?o=5&a=510";
+var SUPPORT_URL = "https://t.me/trafff8";
+var VIDEO_URL = "https://youtu.be/gy94Rp1ykCw?si=MlnN1V841XJLh7PY";
+
+var IMG_MAIN = "https://raw.githubusercontent.com/alxyarb/jumper-tma/main/jumper_main.png"; 
+var IMG_REG = "https://raw.githubusercontent.com/alxyarb/jumper-tma/main/jumper_reg.png";
+var IMG_FINAL = "https://raw.githubusercontent.com/alxyarb/jumper-tma/main/jumper_final.png";
+
+var TEXTS = {
+  'ru': { 
+    'back': "⬅️ Назад", 
+    'sub_req': "🛑 Доступ ограничен!\n\nЧтобы активировать нейросеть Jumper Predictor, вы должны быть подписаны на наш официальный канал.", 
+    'sub_btn': "ПОДПИСАТЬСЯ 🔄", 
+    'check_btn': "Я ПОДПИСАЛСЯ ✅", 
+    'reg_req': "Почти готово! 🚀\n\nДля синхронизации софта с вашим игровым аккаунтом:\n1. Зарегистрируйтесь на платформе по кнопке ниже (обязательно).\n2. После регистрации нажмите 'ПОДТВЕРДИТЬ' для калибровки точности сигналов.", 
+    'reg_btn': "РЕГИСТРАЦИЯ (СИНХРОНИЗАЦИЯ) 🎰", 
+    'confirm_btn': "ПОДТВЕРДИТЬ ✅", 
+    'supp': "Поддержка 👨‍💻", 
+    'play': "ЗАПУСТИТЬ JUMPER 🚀", 
+    'how': "Инструкция ❓", 
+    'final': "✅ Синхронизация успешна!\n\nНейросеть откалибрована под ваш аккаунт. Нажимай кнопку ниже и следуй траектории прыжков.", 
+    'err': "❌ Ошибка! Подписка не найдена." 
+  },
+  'uz': { 
+    'back': "⬅️ Orqaga", 
+    'sub_req': "🛑 Kirish cheklangan!\n\nJumper Predictor neyrotarmog'ini faollashtirish uchun siz bizning rasmiy kanalimizga obuna bo'lishingiz kerak.", 
+    'sub_btn': "OBUNA BO'LISH 🔄", 
+    'check_btn': "MEN OBUNA BO'LDIM ✅", 
+    'reg_req': "Deyarli tayyor! 🚀\n\nDasturni o'yin hisobingiz bilan sinxronlashtirish uchun:\n1. Quyidagi tugma orqali platformada ro'yxatdan o'ting (shart).\n2. Ro'yxatdan o'tgandan so'ng, signallarning aniqligini kalibrlash uchun 'TASDIQLASH' tugmasini bosing.", 
+    'reg_btn': "RO'YXATDAN O'TISH (SINXRONIZATSIYA) 🎰", 
+    'confirm_btn': "TASDIQLASH ✅", 
+    'supp': "Qo'llab-quvvatlash 👨‍💻", 
+    'play': "JUMPER-NI ISHGA TUSHIRISH 🚀", 
+    'how': "Ko'rsatma ❓", 
+    'final': "✅ Sinxronizatsiya muvaffaqiyatli!\n\nNeyrotarmoq sizning hisobingiz uchun kalibrlangan. Quyidagi tugmani bosing va sakrash trayektoriyasiga amal qiling.", 
+    'err': "❌ Xato! Obuna topilmadi." 
+  },
+  'kz': { 
+    'back': "⬅️ Артқа", 
+    'sub_req': "🛑 Кіру шектелген!\n\nJumper Predictor нейрожелісін белсендіру үшін сіз біздің ресми арнамызға тіркелуіңіз керек.", 
+    'sub_btn': "ТІРКЕЛУ 🔄", 
+    'check_btn': "МЕН ТІРКЕЛДІМ ✅", 
+    'reg_req': "Дайын болуға жақын! 🚀\n\nБағдарламаны ойын аккаунтыңызбен синхрондау үшін:\n1. Төмендегі түйме арқылы платформада тіркеліңіз (міндетті).\n2. Тіркелгеннен кейін сигналдардың дәлдігін калибрлеу үшін 'РАСТАУ' түймесін басыңыз.", 
+    'reg_btn': "ТІРКЕЛУ (СИНХРОНДАУ) 🎰", 
+    'confirm_btn': "РАСТАУ ✅", 
+    'supp': "Қолдау көрсету 👨‍💻", 
+    'play': "JUMPER-ДІ ІСКЕ ҚОСУ 🚀", 
+    'how': "Нұсқаулық ❓", 
+    'final': "✅ Синхрондау сәтті аяқталды!\n\nНейрожелі сіздің аккаунтыңызға калибрленген. Төмендегі түймені басып, секіру траекториясын бақылаңыз.", 
+    'err': "❌ Қате! Жазылым табылмады." 
+  },
+  'az': { 
+    'back': "⬅️ Geri", 
+    'sub_req': "🛑 Giriş məhdudlaşdırılıb!\n\nJumper Predictor neyron şəbəkəsini aktivləşdirmək üçün rəsmi kanalımıza abunə olmalısınız.", 
+    'sub_btn': "ABUNƏ OLUN 🔄", 
+    'check_btn': "ABUNƏ OLDUM ✅", 
+    'reg_req': "Demək olar ki, hazırdır! 🚀\n\nProqramı oyun hesabınızla sinxronizasiya etmək üçün:\n1. Aşağıdakı düymə ilə platformada qeydiyyatdan keçin (mütləq).\n2. Qeydiyyatdan keçdikdən sonra siqnalların dəqiqliyini kalibrləmək üçün 'TƏSDİQ ET' düyməsini basın.", 
+    'reg_btn': "QEYDİYYAT (SİNXRONİZASİYA) 🎰", 
+    'confirm_btn': "TƏSDİQ ET ✅", 
+    'supp': "Dəstək 👨‍💻", 
+    'play': "JUMPER-İ BAŞLAT 🚀", 
+    'how': "Təlimat ❓", 
+    'final': "✅ Sinxronizasiya uğurludur!\n\nNeyron şəbəkə hesabınız üçün kalibrlənib. Aşağıdakı düyməni basın və tullanma trayektoriyasını izləyin.", 
+    'err': "❌ Xəta! Abunəlik tapılmadı." 
+  }
+};
+
+function doPost(e) {
+  try {
+    var update = JSON.parse(e.postData.contents);
+    if (update.message && update.message.text === "/start") sendLangMenu(update.message.chat.id);
+    if (update.callback_query) handleCallback(update.callback_query);
+  } catch (err) {}
+}
+
+function handleCallback(query) {
+  var chatId = query.message.chat.id;
+  var msgId = query.message.message_id;
+  var data = query.data;
+  var userId = query.from.id;
+
+  if (data.indexOf("lang_") === 0) { deleteMessage(chatId, msgId); sendSubMenu(chatId, data.replace("lang_", "")); }
+  else if (data === "back_lang") { deleteMessage(chatId, msgId); sendLangMenu(chatId); }
+  else if (data.indexOf("check_sub_") === 0) {
+    var l = data.replace("check_sub_", "");
+    if (checkSubscription(userId)) { deleteMessage(chatId, msgId); sendRegMenu(chatId, l); }
+    else { answerCallback(query.id, TEXTS[l].err); }
+  }
+  else if (data.indexOf("confirm_reg_") === 0) { deleteMessage(chatId, msgId); sendFinalMenu(chatId, data.replace("confirm_reg_", "")); }
+  else if (data.indexOf("back_reg_") === 0) { deleteMessage(chatId, msgId); sendRegMenu(chatId, data.replace("back_reg_", "")); }
+}
+
+function checkSubscription(userId) {
+  var url = "https://api.telegram.org/bot" + TOKEN + "/getChatMember?chat_id=" + CHANNEL_ID + "&user_id=" + userId;
+  var res = JSON.parse(UrlFetchApp.fetch(url, {muteHttpExceptions: true}).getContentText());
+  return (res.ok && ["member", "administrator", "creator"].indexOf(res.result.status) !== -1);
+}
+
+function sendLangMenu(chatId) {
+  var kb = { inline_keyboard: [
+    [{text: "🇷🇺 RU", callback_data: "lang_ru"}, {text: "🇺🇿 UZ", callback_data: "lang_uz"}],
+    [{text: "🇰🇿 KZ", callback_data: "lang_kz"}, {text: "🇦🇿 AZ", callback_data: "lang_az"}]
+  ]};
+  sendPhoto(chatId, IMG_MAIN, "Выберите язык / Select language:", kb);
+}
+
+function sendSubMenu(chatId, lang) {
+  var kb = { inline_keyboard: [[{text: TEXTS[lang].sub_btn, url: "https://t.me/ggdramma"}],[{text: TEXTS[lang].check_btn, callback_data: "check_sub_" + lang}],[{text: TEXTS[lang].back, callback_data: "back_lang"}]] };
+  sendPhoto(chatId, IMG_MAIN, TEXTS[lang].sub_req, kb);
+}
+
+function sendRegMenu(chatId, lang) {
+  var kb = { inline_keyboard: [[{text: TEXTS[lang].reg_btn, url: REG_URL}],[{text: TEXTS[lang].confirm_btn, callback_data: "confirm_reg_" + lang}],[{text: TEXTS[lang].supp, url: SUPPORT_URL}],[{text: TEXTS[lang].back, callback_data: "lang_" + lang}]] };
+  sendPhoto(chatId, IMG_REG, TEXTS[lang].reg_req, kb);
+}
+
+function sendFinalMenu(chatId, lang) {
+  var kb = { inline_keyboard: [[{text: TEXTS[lang].play, web_app: {url: MINI_APP_URL}}],[{text: TEXTS[lang].how, url: VIDEO_URL}],[{text: TEXTS[lang].supp, url: SUPPORT_URL}],[{text: TEXTS[lang].back, callback_data: "back_reg_" + lang}]] };
+  sendPhoto(chatId, IMG_FINAL, TEXTS[lang].final, kb);
+}
+
+function sendPhoto(chatId, photo, caption, kb) {
+  var url = "https://api.telegram.org/bot" + TOKEN + "/sendPhoto";
+  var payload = { chat_id: String(chatId), photo: photo, caption: caption, reply_markup: JSON.stringify(kb) };
+  UrlFetchApp.fetch(url, { method: "post", contentType: "application/json", payload: JSON.stringify(payload), muteHttpExceptions: true });
+}
+
+function deleteMessage(chatId, msgId) {
+  UrlFetchApp.fetch("https://api.telegram.org/bot" + TOKEN + "/deleteMessage", { method: "post", contentType: "application/json", payload: JSON.stringify({ chat_id: String(chatId), message_id: msgId }), muteHttpExceptions: true });
+}
+
+function answerCallback(id, text) {
+  UrlFetchApp.fetch("https://api.telegram.org/bot" + TOKEN + "/answerCallbackQuery", { method: "post", contentType: "application/json", payload: JSON.stringify({ callback_query_id: id, text: text, show_alert: true }), muteHttpExceptions: true });
+}
